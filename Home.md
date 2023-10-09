@@ -1,0 +1,1 @@
+<h1 align="center">Welcome to the Stardust Defender wiki!</h1>
